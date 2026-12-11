@@ -860,7 +860,7 @@ const skT={
   qv:c=>['Visita agendada',fmt(c.compar)+(c.compar===1?' comparecimento registrado':' comparecimentos registrados')+' no sistema'],
   qa:()=>['Sem visita marcada, com a loja e gerente',''],
   qe:()=>['Encerrados sem venda','Prazo esgotado, cliente que não atende, crédito recusado, desistência'],
-  qs:()=>['Venda cadastrada','Confirmado lead a lead com o gerente da loja'],
+  qs:()=>['Venda cadastrada','10 vendas confirmadas com as lojas; só esta está com desfecho no MobGestor'],
   d1:()=>['Só pesquisando ou compra futura','Candidatos a uma régua de nutrição'],
   d2:()=>['Buscavam outro assunto','SAC, locação e outros setores'],
   d3:()=>['Outros motivos','Valor, desistência, outra loja, cliente não localizado'],
@@ -959,14 +959,17 @@ field($('#field'),420,{drift:true});field($('#field2'),260,{drift:true});
   const dotsWrap=$('#wgalDots');
   const dots=$$('button',dotsWrap);
   let i=0;
-  const go=n=>{i=(n+slides.length)%slides.length;slides[i].scrollIntoView({behavior:'smooth',block:'nearest',inline:'center'});dots.forEach((d,j)=>d.classList.toggle('active',j===i));};
+  const go=n=>{i=(n+slides.length)%slides.length;track.scrollTo({left:slides[i].offsetLeft,behavior:'smooth'});dots.forEach((d,j)=>d.classList.toggle('active',j===i));};
   $('#wgalPrev').addEventListener('click',()=>go(i-1));
   $('#wgalNext').addEventListener('click',()=>go(i+1));
   dots.forEach((d,j)=>d.addEventListener('click',()=>go(j)));
   go(0);
-  let t=setInterval(()=>go(i+1),6000);
-  track.addEventListener('pointerdown',()=>clearInterval(t));
-  dotsWrap.addEventListener('pointerdown',()=>clearInterval(t));
+  let t=null;
+  const stop=()=>{if(t){clearInterval(t);t=null;}};
+  const start=()=>{stop();t=setInterval(()=>go(i+1),6000);};
+  new IntersectionObserver(es=>{es[0].isIntersecting?start():stop();},{threshold:.4}).observe(track);
+  track.addEventListener('pointerdown',stop);
+  dotsWrap.addEventListener('pointerdown',stop);
 })();
 ScrollTrigger.sort();ScrollTrigger.refresh();addEventListener('load',()=>ScrollTrigger.refresh());
 </script>
