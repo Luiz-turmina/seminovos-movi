@@ -344,6 +344,24 @@ section{position:relative}
 
 .two.e2{grid-template-columns:1fr 1fr}
 @media(max-width:1000px){.two.e2{grid-template-columns:1fr}}
+
+/* ===== v3: carrossel de grupos (fotos WhatsApp) ===== */
+.wgal{position:relative;margin-top:30px;max-width:380px}
+.wgal-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:22px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.wgal-track::-webkit-scrollbar{display:none}
+.wgal-slide{flex:0 0 100%;scroll-snap-align:center;background:linear-gradient(160deg,var(--ink-3),var(--ink-2));border:1px solid rgba(255,255,255,.08);border-radius:22px;overflow:hidden}
+.wgal-slide img{width:100%;display:block}
+.wgal-slide figcaption{padding:14px 20px 20px;font-size:.92rem;color:#c9ccd1;line-height:1.45}
+.wgal-btn{position:absolute;top:40%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;background:rgba(13,10,18,.82);border:1px solid rgba(255,255,255,.16);color:#fff;font-size:1.5rem;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .2s;z-index:2}
+.wgal-btn:hover{background:var(--purple)}
+.wgal-btn.prev{left:-20px}
+.wgal-btn.next{right:-20px}
+.wgal-dots{display:flex;gap:8px;justify-content:center;margin-top:16px}
+.wgal-dots button{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.25);border:none;padding:0;cursor:pointer;transition:background .2s,transform .2s}
+.wgal-dots button.active{background:var(--amber);transform:scale(1.35)}
+.wgal-wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(24px,4vw,56px);align-items:center}
+@media(max-width:900px){.wgal-wrap{grid-template-columns:1fr}.wgal{max-width:420px;margin-left:auto;margin-right:auto}}
+@media(max-width:480px){.wgal{max-width:100%}.wgal-btn.prev{left:4px}.wgal-btn.next{right:4px}}
 .tiles.t3{grid-template-columns:repeat(3,1fr)}
 @media(max-width:1000px){.tiles.t3{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:800px){.tiles.t3{grid-template-columns:1fr}}
@@ -388,7 +406,7 @@ section{position:relative}
       <span class="mi"><span><em class="num" data-hero-n>2.926</em> leads.</span></span><br><span class="mi"><span>Todos com SDR.</span></span>
     </h1>
     <p class="lede" data-rv>O atendimento das SDRs da BLU aos leads do MobiBot, de 10 de novembro a 11 de dezembro de 2026.</p>
-    <div class="hero-meta" data-rv><span>2 SDRs dedicadas</span><span>103 lojas e a Central receberam leads das SDRs</span><span>671 leads com intenção real de compra</span><span>10 vendas confirmadas pela Movida no período</span></div>
+    <div class="hero-meta" data-rv><span>2 SDRs dedicadas</span><span>103 lojas e a Central receberam leads das SDRs</span><span>671 leads com intenção real de compra</span><span>10 vendas confirmadas (1 no MobGestor)</span></div>
   </div>
   <div class="scrollcue"><span>Role</span><i></i></div>
 </section>
@@ -446,16 +464,16 @@ section{position:relative}
   <div class="wrap">
     <div class="head"><div class="eyebrow" data-rv>04 <b>Qualificados e vendas</b></div>
       <h2 class="disp h2" data-split>Dos 671 qualificados, 92 têm visita e 10 vendas confirmadas no período</h2>
-      <p class="lede" data-rv>A Movida confirmou 10 vendas entre 10/11 e 11/12. O acompanhamento de cada visita e cada venda passa a ser feito lead a lead, direto com os gerentes de cada loja.</p></div>
+      <p class="lede" data-rv>A Movida confirmou 10 vendas entre 10/11 e 11/12, por cruzamento direto com os gerentes de loja. No MobGestor, só 1 lead aparece com o desfecho de venda registrado. O acompanhamento de cada visita e cada venda passa a ser feito lead a lead, direto com os gerentes de cada loja.</p></div>
     <div class="tiles t3">
       <article class="tile rv"><div><div class="k">Visitas com data marcada</div><div class="v num"><span data-count="92">0</span></div></div><div class="d">14% dos qualificados, com visita registrada no sistema</div></article>
       <article class="tile rv"><div><div class="k">Comparecimentos registrados</div><div class="v num"><span data-count="11">0</span></div></div><div class="d">12% das 92 visitas com data marcada</div></article>
-      <article class="tile rv" style="border-color:rgba(238,113,3,.8)"><div><div class="k">Vendas confirmadas</div><div class="v num"><span data-count="10">0</span></div></div><div class="d">Número informado pela Movida para o período</div></article>
+      <article class="tile rv" style="border-color:rgba(238,113,3,.8)"><div><div class="k">Vendas confirmadas</div><div class="v num"><span data-count="10">0</span></div></div><div class="d">10 por cruzamento com as lojas; 1 com desfecho de venda no MobGestor</div></article>
     </div>
     <div class="two e2">
       <div class="sdr rv" style="padding:clamp(22px,2.6vw,34px)">
         <h3 style="font-size:1.5rem;margin-bottom:12px">Como confirmamos as vendas agora</h3>
-        <p style="color:#c9ccd1;font-size:.98rem;line-height:1.55">A Movida confirmou 10 vendas diretamente com a BLU no período. Em vez de depender do registro de cada proposta no sistema, o time passa a validar lead a lead, direto com os gerentes de cada loja.</p>
+        <p style="color:#c9ccd1;font-size:.98rem;line-height:1.55">A Movida confirmou 10 vendas diretamente com a BLU no período. No MobGestor, apenas 1 lead está com o desfecho de venda registrado — as outras 9 vieram do cruzamento direto com os gerentes de loja. Por isso a validação passa a ser feita lead a lead, junto com cada gerente.</p>
       </div>
       <div class="sdr rv" style="padding:clamp(22px,2.6vw,34px)">
         <h3 style="font-size:1.5rem;margin-bottom:4px">Motivos de encerramento dos qualificados</h3>
@@ -619,10 +637,40 @@ section{position:relative}
   </div>
 </section>
 
-<!-- 13 PRÓXIMOS PASSOS -->
+<!-- 13 GRUPOS -->
+<section id="grupos" class="sec dark" data-nav="Grupos">
+  <div class="wrap">
+    <div class="head"><div class="eyebrow" data-rv>13 <b>Grupos e gerentes</b></div>
+      <h2 class="disp h2" data-split>Grupos organizados, gerentes respondendo bem</h2>
+      <p class="lede" data-rv>Esta semana fechamos a organização de todos os grupos de envio de leads por loja e avisamos individualmente cada gerente. O retorno tem sido positivo: confirmação rápida do recebimento, cliente já sendo chamado na loja e vendas comemoradas no próprio grupo.</p></div>
+    <div class="wgal-wrap">
+      <div class="sdr rv" style="padding:clamp(22px,2.6vw,34px)">
+        <h3 style="font-size:1.4rem;margin-bottom:12px">O que mudou</h3>
+        <p style="color:#c9ccd1;font-size:.98rem;line-height:1.55">Cada loja agora tem um grupo próprio de envio de leads, com o gerente identificado e avisado individualmente. O resultado aparece nas próprias conversas: gerentes confirmando o agendamento, chamando o cliente assim que ele chega e comemorando quando a venda fecha.</p>
+        <p class="note" style="margin-top:16px">7 prints de grupos reais da operação, de lojas diferentes, nos últimos dias.</p>
+      </div>
+      <div class="wgal rv">
+        <div class="wgal-track" id="wgalTrack">
+        <figure class="wgal-slide"><img src="grupo-1.jpg" alt="Print de grupo de WhatsApp da Movida Seminovos com gerente de loja" loading="lazy"><figcaption>Gerente comemora o agendamento já pronto: “que bacana, tudo mastigado”</figcaption></figure>
+        <figure class="wgal-slide"><img src="grupo-2.jpg" alt="Print de grupo de WhatsApp da Movida Seminovos com gerente de loja" loading="lazy"><figcaption>“Essa é mais uma arma que temos para garantir vendas”, resume um gerente ao ver o agendamento</figcaption></figure>
+        <figure class="wgal-slide"><img src="grupo-3.jpg" alt="Print de grupo de WhatsApp da Movida Seminovos com gerente de loja" loading="lazy"><figcaption>“Vamos aproveitar esses contatos, time”</figcaption></figure>
+        <figure class="wgal-slide"><img src="grupo-4.jpg" alt="Print de grupo de WhatsApp da Movida Seminovos com gerente de loja" loading="lazy"><figcaption>Gerente confirma o atendimento ao cliente agendado pela SDR</figcaption></figure>
+        <figure class="wgal-slide"><img src="grupo-5.jpg" alt="Print de grupo de WhatsApp da Movida Seminovos com gerente de loja" loading="lazy"><figcaption>Loja avisa “cliente sendo atendido” e comemora no grupo</figcaption></figure>
+        <figure class="wgal-slide"><img src="grupo-6.jpg" alt="Print de grupo de WhatsApp da Movida Seminovos com gerente de loja" loading="lazy"><figcaption>“Bom dia! Estamos falando com o cliente”, responde o gerente na hora</figcaption></figure>
+        <figure class="wgal-slide"><img src="grupo-7.jpg" alt="Print de grupo de WhatsApp da Movida Seminovos com gerente de loja" loading="lazy"><figcaption>“Já chamei o cliente aqui, obrigada” — e o cliente chega na loja</figcaption></figure>
+        </div>
+        <button class="wgal-btn prev" id="wgalPrev" aria-label="Foto anterior">‹</button>
+        <button class="wgal-btn next" id="wgalNext" aria-label="Próxima foto">›</button>
+        <div class="wgal-dots" id="wgalDots"><button data-i="0" aria-label="Foto 1"></button><button data-i="1" aria-label="Foto 2"></button><button data-i="2" aria-label="Foto 3"></button><button data-i="3" aria-label="Foto 4"></button><button data-i="4" aria-label="Foto 5"></button><button data-i="5" aria-label="Foto 6"></button><button data-i="6" aria-label="Foto 7"></button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 14 PRÓXIMOS PASSOS -->
 <section id="proximos" class="sec paper" data-nav="Próximos passos">
   <div class="wrap">
-    <div class="head"><div class="eyebrow" data-rv>13 <b>Próximos passos</b></div>
+    <div class="head"><div class="eyebrow" data-rv>14 <b>Próximos passos</b></div>
       <h2 class="disp h2" data-split>O que começa agora</h2></div>
     <div class="next n4" style="grid-template-columns:1fr;max-width:640px">
       <article class="nx rv"><div class="ix">1</div><h3>Validar lead a lead com os gerentes</h3><p>Esta semana fechamos a organização de todos os grupos de envio de leads e avisamos individualmente cada gerente de loja. Com o canal direto já funcionando, o próximo passo é revisar cada lead que está com a loja: o que aconteceu, qual a objeção e o que falta para marcar a visita. As SDRs relatam o preço como objeção frequente; no sistema, o motivo de encerramento mais registrado é o cliente que não atende.</p><div class="stat"><b data-count="181">0</b>qualificados sem visita marcada, com gerentes, Busca e Resgate ou SDR</div></article>
@@ -642,6 +690,7 @@ section{position:relative}
       <div><b class="num" data-count="92">0</b><span>visitas agendadas</span></div>
       <div><b class="num" data-count="10">0</b><span>vendas confirmadas</span></div>
     </div>
+    <p class="note" style="margin-top:14px;opacity:.75;max-width:none">10 por cruzamento de dados direto com as lojas; 1 está cadastrada com desfecho de venda no MobGestor.</p>
     <div class="cobrand"><span class="logo logo-mov" style="height:46px" role="img" aria-label="Seminovos Movida"></span><span class="x">×</span><span class="logo logo-blu" style="height:54px" role="img" aria-label="BLU Sales Group"></span></div>
   </div>
 </section>
@@ -746,7 +795,7 @@ function paintSpeed(){const c=cur();const tot=BK.reduce((s,k)=>s+c[k[1]],0);
     a.innerHTML='<div class="who"><div class="av">'+n[0]+'</div><div><h3>'+n+'</h3><div class="role">SDR · BLU Sales Group</div></div></div>'+
       '<div class="rowm"><div class="m"><b class="num" data-c="'+c.leads+'">0</b><span>leads</span></div><div class="m"><b class="num" data-c="'+c.qual+'">0</b><span>qualificados</span></div><div class="m"><b class="num" data-c="'+Math.round(c.med)+'" data-s=" min">0</b><span>mediana 1ª abordagem</span></div></div>'+
       '<div class="bars">'+[['Qualificação',c.tx_qual,pct(c.tx_qual)],['Qualificado ou desqualificado',c.desfecho,pct(c.desfecho,0)],['Até 1 hora',c.le60,pct(c.le60,0)],['Passados às lojas',c.loja/c.leads,pct(c.loja/c.leads,0)]].map(r=>'<div class="br"><span>'+r[0]+'</span><div class="tr"><i data-w="'+Math.min(1,r[1])+'"></i></div><b>'+r[2]+'</b></div>').join('')+'</div>'+
-      '<div class="sst"><span>Em follow-up: <b>'+fmt(c.andamento)+'</b></span><span>Visitas: <b>'+fmt(c.visita)+'</b></span><span>Em negociação: <b>'+fmt(c.negoc)+'</b></span><span>Vendas: <b>'+fmt(c.venda)+'</b></span><span>Mediana sem 10/11 e 20/11: <b>'+fmt(c.med_excl)+' min</b></span></div>';
+      '<div class="sst"><span>Em follow-up: <b>'+fmt(c.andamento)+'</b></span><span>Visitas: <b>'+fmt(c.visita)+'</b></span><span>Em negociação: <b>'+fmt(c.negoc)+'</b></span><span>Vendas no sistema: <b>'+fmt(c.venda)+'</b></span><span>Mediana sem 10/11 e 20/11: <b>'+fmt(c.med_excl)+' min</b></span></div>';
     el.appendChild(a);
     ScrollTrigger.create({trigger:a,start:'top 80%',once:true,onEnter:()=>{$$('[data-c]',a).forEach(x=>countUp(x,+x.dataset.c,{suf:x.dataset.s||''}));$$('.tr i',a).forEach((i,k)=>gsap.to(i,{width:(+i.dataset.w*100)+'%',duration:1.4,ease:'expo.out',delay:.2+k*.1}))}})});
 })();
@@ -904,6 +953,21 @@ function field(cv,n,opts={}){const x=cv.getContext('2d');let W,H,dpr;const P=[];
 }
 field($('#field'),420,{drift:true});field($('#field2'),260,{drift:true});
 
+(()=>{
+  const track=$('#wgalTrack');if(!track)return;
+  const slides=$$('.wgal-slide',track);
+  const dotsWrap=$('#wgalDots');
+  const dots=$$('button',dotsWrap);
+  let i=0;
+  const go=n=>{i=(n+slides.length)%slides.length;slides[i].scrollIntoView({behavior:'smooth',block:'nearest',inline:'center'});dots.forEach((d,j)=>d.classList.toggle('active',j===i));};
+  $('#wgalPrev').addEventListener('click',()=>go(i-1));
+  $('#wgalNext').addEventListener('click',()=>go(i+1));
+  dots.forEach((d,j)=>d.addEventListener('click',()=>go(j)));
+  go(0);
+  let t=setInterval(()=>go(i+1),6000);
+  track.addEventListener('pointerdown',()=>clearInterval(t));
+  dotsWrap.addEventListener('pointerdown',()=>clearInterval(t));
+})();
 ScrollTrigger.sort();ScrollTrigger.refresh();addEventListener('load',()=>ScrollTrigger.refresh());
 </script>
 </body>
