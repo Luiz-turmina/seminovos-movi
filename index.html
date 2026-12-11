@@ -195,11 +195,11 @@ section{position:relative}
 .cad{position:relative;padding:34px 0 10px}
 .cad .line{position:absolute;left:0;right:0;top:44px;height:3px;background:rgba(11,12,14,.12);border-radius:2px;overflow:hidden}
 .cad .line i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--movida),var(--amber))}
-.cad .pts{position:relative;display:grid;grid-template-columns:repeat(9,1fr);gap:4px}
+.cad .pts{position:relative;display:grid;grid-template-columns:repeat(5,1fr);gap:4px}
 .cad .p{text-align:center;position:relative}
 .cad .p u{display:block;margin:0 auto 12px;width:22px;height:22px;border-radius:50%;background:var(--paper);border:3px solid var(--movida);transform:scale(0);text-decoration:none}
 .cad .p b{display:block;font-size:.78rem}.cad .p span{font-size:.68rem;color:var(--mute-p)}
-@media(max-width:700px){.cad .pts{grid-template-columns:repeat(3,1fr);row-gap:18px}.cad .line{display:none}}
+@media(max-width:700px){.cad .pts{grid-template-columns:repeat(1,1fr);row-gap:18px}.cad .line{display:none}}
 .pipe{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(24px,4vw,56px);align-items:center}
 @media(max-width:900px){.pipe{grid-template-columns:1fr}}
 .pbar{height:30px;border-radius:15px;background:rgba(11,12,14,.1);overflow:hidden;display:flex}
@@ -388,7 +388,7 @@ section{position:relative}
       <span class="mi"><span><em class="num" data-hero-n>2.926</em> leads.</span></span><br><span class="mi"><span>Todos com SDR.</span></span>
     </h1>
     <p class="lede" data-rv>O atendimento das SDRs da BLU aos leads do MobiBot, de 10 de novembro a 11 de dezembro de 2026.</p>
-    <div class="hero-meta" data-rv><span>2 SDRs dedicadas</span><span>103 lojas e a Central receberam leads das SDRs</span><span>671 leads com intenção real de compra</span><span>3 vendas cadastradas, e a loja ainda pode ter outras a registrar</span></div>
+    <div class="hero-meta" data-rv><span>2 SDRs dedicadas</span><span>103 lojas e a Central receberam leads das SDRs</span><span>671 leads com intenção real de compra</span><span>10 vendas confirmadas pela Movida no período</span></div>
   </div>
   <div class="scrollcue"><span>Role</span><i></i></div>
 </section>
@@ -445,19 +445,17 @@ section{position:relative}
 <section id="qualif" class="sec dark" data-nav="Qualificados">
   <div class="wrap">
     <div class="head"><div class="eyebrow" data-rv>04 <b>Qualificados e vendas</b></div>
-      <h2 class="disp h2" data-split>Dos 671 qualificados, 92 têm visita e 3 vendas estão cadastradas</h2>
-      <p class="lede" data-rv>O que o sistema mostra depende de a loja atualizar cada proposta. Há indícios de que as visitas realizadas e as vendas estão acima do que aparece hoje: 79 visitas já passaram da data e só 11 têm comparecimento registrado.</p></div>
+      <h2 class="disp h2" data-split>Dos 671 qualificados, 92 têm visita e 10 vendas confirmadas no período</h2>
+      <p class="lede" data-rv>A Movida confirmou 10 vendas entre 10/11 e 11/12. O acompanhamento de cada visita e cada venda passa a ser feito lead a lead, direto com os gerentes de cada loja.</p></div>
     <div class="tiles t3">
       <article class="tile rv"><div><div class="k">Visitas com data marcada</div><div class="v num"><span data-count="92">0</span></div></div><div class="d">14% dos qualificados, com visita registrada no sistema</div></article>
-      <article class="tile rv"><div><div class="k">Comparecimentos registrados</div><div class="v num"><span data-count="11">0</span></div></div><div class="d">Entre as 79 visitas com data até 10/12, só 11 constam como realizadas no sistema</div></article>
-      <article class="tile rv" style="border-color:rgba(238,113,3,.8)"><div><div class="k">Venda cadastrada</div><div class="v num"><span data-count="3">0</span></div></div><div class="d">Cadastrada na aba de qualificados. A loja ainda pode ter vendas a registrar</div></article>
+      <article class="tile rv"><div><div class="k">Comparecimentos registrados</div><div class="v num"><span data-count="11">0</span></div></div><div class="d">12% das 92 visitas com data marcada</div></article>
+      <article class="tile rv" style="border-color:rgba(238,113,3,.8)"><div><div class="k">Vendas confirmadas</div><div class="v num"><span data-count="10">0</span></div></div><div class="d">Número informado pela Movida para o período</div></article>
     </div>
     <div class="two e2">
       <div class="sdr rv" style="padding:clamp(22px,2.6vw,34px)">
-        <h3 style="font-size:1.5rem;margin-bottom:12px">O que falta chegar ao sistema</h3>
-        <p style="color:#c9ccd1;font-size:.98rem;line-height:1.55">Quem fecha a venda é a loja, e é ela quem registra o resultado no MobGestor. Enquanto a visita e a proposta não são atualizadas, uma venda feita no balcão não aparece para a Movida nem para a BLU.</p>
-        <p style="color:#c9ccd1;font-size:.98rem;line-height:1.55;margin-top:12px">Por isso propomos que as lojas registrem o comparecimento de cada visita e o desfecho de cada proposta. É o que permite medir a venda real do projeto.</p>
-        <p class="note" style="margin-top:16px">Na planilha de resumo da Movida, a coluna Visitas Agendadas (667) conta os leads que a Central passou à loja. Com data de visita marcada no sistema são 92, número usado aqui.</p><p class="note" style="margin-top:8px">Há ainda 2 vendas cadastradas em leads sem SDR (anterior ao início da operação das SDRs), fora desta base.</p>
+        <h3 style="font-size:1.5rem;margin-bottom:12px">Como confirmamos as vendas agora</h3>
+        <p style="color:#c9ccd1;font-size:.98rem;line-height:1.55">A Movida confirmou 10 vendas diretamente com a BLU no período. Em vez de depender do registro de cada proposta no sistema, o time passa a validar lead a lead, direto com os gerentes de cada loja.</p>
       </div>
       <div class="sdr rv" style="padding:clamp(22px,2.6vw,34px)">
         <h3 style="font-size:1.5rem;margin-bottom:4px">Motivos de encerramento dos qualificados</h3>
@@ -477,6 +475,12 @@ section{position:relative}
     <div class="speed">
       <div class="rv"><div class="big num"><span data-bind="med">0</span><small>min</small></div><div class="bigcap">mediana do tempo até a primeira abordagem</div></div>
       <div class="rv"><div class="stack" id="stack"></div><div class="legend" id="legend"></div><p class="note" id="sline" style="margin-top:16px;font-size:.95rem"></p></div>
+    </div>
+    <div class="card rv" style="margin-bottom:20px">
+      <h3>Queda no tempo de resposta</h3><div class="sub">Mediana do tempo até a primeira abordagem, leads de horário comercial · primeiras 2 semanas (10/11 a 23/11) × últimas 2 semanas completas (27/11 a 10/12)</div>
+      <div class="eqrow" style="margin-top:16px"><b>Primeiras 2 semanas</b><div class="eqbar"><i style="--w:100%;background:linear-gradient(135deg,var(--movida),var(--amber))"><span>65 min</span></i></div></div>
+      <div class="eqrow"><b>Últimas 2 semanas</b><div class="eqbar"><i style="--w:38%;background:linear-gradient(135deg,var(--purple-2),var(--purple))"><span>25 min</span></i></div></div>
+      <p class="note" style="margin-top:6px">Redução de 61% no tempo de primeira resposta.</p>
     </div>
     <div class="card rv">
       <h3>Quando os leads chegam e quando são atendidos</h3><div class="sub">Leads criados por hora do dia (cinza) e leads assumidos pela SDR por hora (laranja), 10/11 a 11/12. A faixa roxa marca o expediente das SDRs, das 7h às 18h.</div>
@@ -506,6 +510,13 @@ section{position:relative}
         <div class="p100" id="p100"></div>
         <p class="note" style="margin-top:12px">Considerando só dias úteis: 27,2% de qualificação para a Júlia e 22,7% para a Suzane.</p>
       </div>
+    </div>
+    <div class="sdr rv" style="padding:clamp(22px,2.6vw,34px);margin-top:24px">
+      <h3 style="font-size:1.4rem;margin-bottom:4px">Como a divisão evoluiu</h3>
+      <div class="role" style="margin-bottom:22px">Primeiras 2 semanas (10/11 a 23/11) × últimas 2 semanas completas (27/11 a 10/12)</div>
+      <div class="eqrow"><b>Primeiras 2 semanas</b><div class="eqbar"><i style="--w:64.7%;background:linear-gradient(135deg,var(--movida),var(--amber))"><span>Suzane · 870 (65%)</span></i><i style="--w:35.3%;background:linear-gradient(135deg,var(--purple-2),var(--purple))"><span>Júlia · 475 (35%)</span></i></div></div>
+      <div class="eqrow"><b>Últimas 2 semanas</b><div class="eqbar"><i style="--w:49.3%;background:linear-gradient(135deg,var(--movida),var(--amber))"><span>Suzane · 632 (49%)</span></i><i style="--w:50.7%;background:linear-gradient(135deg,var(--purple-2),var(--purple))"><span>Júlia · 649 (51%)</span></i></div></div>
+      <p class="note" style="margin-top:6px">A divisão começou desigual (65%/35%) e ficou quase equilibrada (49%/51%). No mesmo período, a taxa de qualificação do time subiu de 21,2% para 23,7%.</p>
     </div>
     <div class="callouts">
       <div class="co rv"><b data-count="312">0</b><span>dos 432 leads de diferença vêm do fim de semana: a Suzane assumiu 525 dos 738 leads de sábado e domingo, a Júlia 213</span></div>
@@ -576,10 +587,10 @@ section{position:relative}
   <div class="wrap">
     <div class="head"><div class="eyebrow" data-rv>11 <b>Em andamento</b></div>
       <h2 class="disp h2" data-split>Dois em cada três leads seguem em cadência de recuperação</h2>
-      <p class="lede" data-rv>A cadência padrão dura 21 dias e tem 9 toques. Dos 2.029 leads em follow-up, 572 já passaram dos 21 dias da cadência e 1.457 seguem em curso.</p></div>
+      <p class="lede" data-rv>A cadência usada até aqui durava 21 dias e tinha 9 toques; desde esta semana, o fluxo passou a ser de 3 toques em até 3 dias, seguido de tag de recuperação e disparos. Dos 2.029 leads em follow-up, 572 já passaram dos 21 dias da cadência anterior e 1.457 seguem em curso.</p></div>
     <div class="pipe">
       <div class="rv"><div class="sub" style="font-size:.9rem;color:var(--mute-p);margin-bottom:10px">Há quantos dias o lead em follow-up entrou</div><div class="pbar" id="pbar"></div><div class="keys" id="pkeys" style="margin-top:16px"></div></div>
-      <div class="rv"><div class="cad" id="cad"><div class="line"><i></i></div><div class="pts" id="pts"></div></div><p class="note" style="margin-top:6px">Ritmo de referência da cadência padrão: 9 toques em 21 dias.</p></div>
+      <div class="rv"><div class="cad" id="cad"><div class="line"><i></i></div><div class="pts" id="pts"></div></div><p class="note" style="margin-top:6px">Novo fluxo de prospecção: 3 toques em até 3 dias, seguidos de tag de recuperação e disparos.</p></div>
     </div>
   </div>
 </section>
@@ -613,14 +624,9 @@ section{position:relative}
   <div class="wrap">
     <div class="head"><div class="eyebrow" data-rv>13 <b>Próximos passos</b></div>
       <h2 class="disp h2" data-split>O que começa agora</h2></div>
-    <div class="next n4">
+    <div class="next n4" style="grid-template-columns:1fr;max-width:640px">
       <article class="nx rv"><div class="ix">1</div><h3>Validar lead a lead com os gerentes</h3><p>Esta semana fechamos a organização de todos os grupos de envio de leads e avisamos individualmente cada gerente de loja. Com o canal direto já funcionando, o próximo passo é revisar cada lead que está com a loja: o que aconteceu, qual a objeção e o que falta para marcar a visita. As SDRs relatam o preço como objeção frequente; no sistema, o motivo de encerramento mais registrado é o cliente que não atende.</p><div class="stat"><b data-count="181">0</b>qualificados sem visita marcada, com gerentes, Busca e Resgate ou SDR</div></article>
-      <article class="nx rv"><div class="ix">2</div><h3>Distribuição igual entre as SDRs</h3><p>Dividir os leads em partes iguais, fins de semana incluídos, para comparar as duas com justiça e reduzir a espera dos leads de sábado e domingo.</p><div class="stat"><b data-count="432">0</b>leads de diferença entre Suzane e Júlia hoje</div></article>
-      <article class="nx rv"><div class="ix">3</div><h3>Pergunta de intenção no MobiBot</h3><p>Incluir no MobiBot a pergunta de direcionamento: comprar, locação ou SAC. A SDR passa a receber primeiro quem declara querer comprar.</p><div class="stat"><b data-count="77" data-suf="%">0</b>dos leads ainda sem intenção de compra confirmada</div></article>
-      <article class="nx rv"><div class="ix">4</div><h3>Lojas atualizando visitas e vendas</h3><p>Registrar no MobGestor o comparecimento de cada visita e o desfecho de cada proposta. A partir da semana que vem, o relatório passa a trazer também os dados de venda e o que está acontecendo com cada lead depois da visita.</p><div class="stat"><b data-count="79">0</b>visitas com data já passada, só 11 com comparecimento registrado</div></article>
     </div>
-    <div class="banner rv"><div><b class="num" data-count="32">0</b></div><div><h3>Fechamento dos primeiros 30 dias</h3><p>Em 32 dias de operação (10/11 a 11/12), esta semana fechamos a organização de todos os grupos de envio de leads e avisamos individualmente cada gerente de loja. A partir da próxima semana, o relatório passa a trazer também os dados de venda e o que está acontecendo com cada lead depois da visita.</p></div></div>
-    <div class="banner rv"><div><b class="num" data-count="2773">0</b></div><div><h3>Base anterior ao início das SDRs</h3><p>Leads de 5/09 a 9/11, criados antes do início das SDRs, que ainda constam como Nova no sistema. Podemos avaliar com a Movida o uso da mesma cadência nessa base.</p></div></div>
   </div>
 </section>
 
@@ -634,7 +640,7 @@ section{position:relative}
       <div><b class="num" data-count="2926">0</b><span>leads com SDR</span></div>
       <div><b class="num" data-count="671">0</b><span>qualificados</span></div>
       <div><b class="num" data-count="92">0</b><span>visitas agendadas</span></div>
-      <div><b class="num" data-count="3">0</b><span>vendas cadastradas</span></div>
+      <div><b class="num" data-count="10">0</b><span>vendas confirmadas</span></div>
     </div>
     <div class="cobrand"><span class="logo logo-mov" style="height:46px" role="img" aria-label="Seminovos Movida"></span><span class="x">×</span><span class="logo logo-blu" style="height:54px" role="img" aria-label="BLU Sales Group"></span></div>
   </div>
@@ -788,7 +794,7 @@ function paintSpeed(){const c=cur();const tot=BK.reduce((s,k)=>s+c[k[1]],0);
   $('#pkeys').innerHTML=seg.map(s=>'<span><i style="background:'+s[2]+'"></i>'+s[0]+': <b>'+fmt(s[1])+'</b> ('+pct(s[1]/tot,1)+')</span>').join('');
   $$('#pbar i').forEach((x,i)=>tipOn(x,()=>'<b>'+seg[i][0]+'</b><br>'+fmt(seg[i][1])+' leads em follow-up'));
   ScrollTrigger.create({trigger:pb,start:'top 88%',once:true,onEnter:()=>$$('i',pb).forEach((i,k)=>gsap.to(i,{width:i.dataset.w+'%',duration:1.4,ease:'expo.out',delay:k*.15}))});
-  const pts=$('#pts');const dias=[0,1,3,5,8,11,14,17,21];pts.innerHTML=dias.map((d,i)=>'<div class="p"><u></u><b>Toque '+(i+1)+'</b><span>dia '+d+'</span></div>').join('');
+  const pts=$('#pts');const etapas=[{l:'Toque 1',d:'dia 0'},{l:'Toque 2',d:'dia 1'},{l:'Toque 3',d:'dia 3'},{l:'Tag recuperação',d:'dia 3'},{l:'Disparos',d:'a partir do dia 4'}];pts.innerHTML=etapas.map(e=>'<div class="p"><u></u><b>'+e.l+'</b><span>'+e.d+'</span></div>').join('');
   ScrollTrigger.create({trigger:pts,start:'top 85%',once:true,onEnter:()=>{gsap.to('.cad .line i',{width:'100%',duration:2.2,ease:'power2.inOut'});$$('.p u',pts).forEach((u,i)=>gsap.to(u,{scale:1,duration:.6,ease:'back.out(2.4)',delay:i*.22}))}});
 })();
 
@@ -805,7 +811,7 @@ const skT={
   qv:c=>['Visita agendada',fmt(c.compar)+(c.compar===1?' comparecimento registrado':' comparecimentos registrados')+' no sistema'],
   qa:()=>['Sem visita marcada, com a loja e gerente',''],
   qe:()=>['Encerrados sem venda','Prazo esgotado, cliente que não atende, crédito recusado, desistência'],
-  qs:()=>['Venda cadastrada','Pode haver mais: depende de a loja atualizar o sistema'],
+  qs:()=>['Venda cadastrada','Confirmado lead a lead com o gerente da loja'],
   d1:()=>['Só pesquisando ou compra futura','Candidatos a uma régua de nutrição'],
   d2:()=>['Buscavam outro assunto','SAC, locação e outros setores'],
   d3:()=>['Outros motivos','Valor, desistência, outra loja, cliente não localizado'],
